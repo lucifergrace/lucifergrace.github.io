@@ -21,8 +21,8 @@ const lowStock=p.stock==="low";
   <p class="price">${escapeHTML(p.price||"Contact for price")}</p>
   ${p.category==="Rockstar Games" ? '<img class="rockstar-logo" src="images/rockstar-logo.png" alt="Rockstar Games">' : ''}
 </div>
-        <span class="status ${lowStock?"low":inStock?"in":"out"}">
-  ${lowStock?"Low Stock":inStock?"In Stock":"Out of Stock"}
+        <span class="status ${p.stock==="low"?"low":inStock?"in":"out"}">
+${p.stock==="low"?"Low Stock":inStock?"In Stock":"Out of Stock"}
 </span>
         <a class="order ${inStock?"":"disabled"}" href="${inStock?escapeHTML(orderUrl):"#"}" target="_blank" rel="noopener">${inStock?"ORDER / ENQUIRE":"CURRENTLY UNAVAILABLE"}</a>
       </article>`;
