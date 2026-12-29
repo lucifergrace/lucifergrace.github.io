@@ -16,7 +16,10 @@ async function loadProducts(){
         <span class="product-category">${escapeHTML(p.category||"Product")}</span>
         <h2>${escapeHTML(p.name||"Untitled product")}</h2>
         <p class="description">${escapeHTML(p.description||"")}</p>
-        <p class="price">${escapeHTML(p.price||"Contact for price")}</p>
+       <div class="price-row">
+  <p class="price">${escapeHTML(p.price||"Contact for price")}</p>
+  ${p.category==="Rockstar Games" ? '<img class="rockstar-logo" src="images/rockstar-logo.png" alt="Rockstar Games">' : ''}
+</div>
         <span class="status ${inStock?"in":"out"}">${inStock?"In Stock":"Out of Stock"}</span>
         <a class="order ${inStock?"":"disabled"}" href="${inStock?escapeHTML(orderUrl):"#"}" target="_blank" rel="noopener">${inStock?"ORDER / ENQUIRE":"CURRENTLY UNAVAILABLE"}</a>
       </article>`;
