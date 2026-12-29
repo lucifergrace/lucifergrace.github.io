@@ -18,5 +18,16 @@
     "image": "",
     "stock": false,
     "orderLink": "https://www.instagram.com/lucifergrace17/"
+  },
+  {
+    "id": 3,
+    "name": "Rockstar Social Club Accounts",
+    "category": "Rockstar Games",
+    "price": "LKR 4,500",
+    "description": "Authorized Rockstar Games Account.",
+    "image": "images/gta5.jpg",
+    "stock": true,
+    "orderLink": "https://www.instagram.com/lucifergrace17/"
   }
 ]
+
