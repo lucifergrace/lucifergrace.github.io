@@ -10,6 +10,7 @@ async function loadProducts(){
     if(!Array.isArray(products)||products.length===0){empty.hidden=false;return;}
     container.innerHTML=products.map(p=>{
       const inStock=p.stock===true;
+const lowStock=p.stock==="low";
       const image=p.image?`<img class="product-image" src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name||"Product")}">`:"";
       const orderUrl=p.orderLink||ORDER_LINK;
       return `<article class="product-card">${image}
@@ -20,7 +21,9 @@ async function loadProducts(){
   <p class="price">${escapeHTML(p.price||"Contact for price")}</p>
   ${p.category==="Rockstar Games" ? '<img class="rockstar-logo" src="images/rockstar-logo.png" alt="Rockstar Games">' : ''}
 </div>
-        <span class="status ${inStock?"in":"out"}">${inStock?"In Stock":"Out of Stock"}</span>
+        <span class="status ${lowStock?"low":inStock?"in":"out"}">
+  ${lowStock?"Low Stock":inStock?"In Stock":"Out of Stock"}
+</span>
         <a class="order ${inStock?"":"disabled"}" href="${inStock?escapeHTML(orderUrl):"#"}" target="_blank" rel="noopener">${inStock?"ORDER / ENQUIRE":"CURRENTLY UNAVAILABLE"}</a>
       </article>`;
     }).join("");
