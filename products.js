@@ -9,7 +9,9 @@ async function loadProducts(){
     const products=await response.json();
     if(!Array.isArray(products)||products.length===0){empty.hidden=false;return;}
     container.innerHTML=products.map(p=>{
-      const inStock=p.stock===true;
+      const inStock = p.stock === true;
+const lowStock = p.stock === "low";
+const available = inStock || lowStock;
 const lowStock=p.stock==="low";
       const image=p.image?`<img class="product-image" src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name||"Product")}">`:"";
       const orderUrl=p.orderLink||ORDER_LINK;
@@ -24,7 +26,7 @@ const lowStock=p.stock==="low";
         <span class="status ${p.stock==="low"?"low":inStock?"in":"out"}">
 ${p.stock==="low"?"Low Stock":inStock?"In Stock":"Out of Stock"}
 </span>
-        <a class="order ${inStock?"":"disabled"}" href="${inStock?escapeHTML(orderUrl):"#"}" target="_blank" rel="noopener">${inStock?"ORDER / ENQUIRE":"CURRENTLY UNAVAILABLE"}</a>
+        <a class="order ${available ? "" : "disabled"}" href="${available ? escapeHTML(orderUrl) : "#"}" target="_blank" rel="noopener">${available ? "ORDER / ENQUIRE" : "CURRENTLY UNAVAILABLE"}</a>
       </article>`;
     }).join("");
   }catch(error){empty.hidden=false;empty.textContent="Products could not be loaded. Please check products.json.";}
