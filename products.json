@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Dialog Package",
+    "category": "Dialog",
+    "price": "Add your price",
+    "description": "Add accurate package details, validity and conditions here.",
+    "image": "",
+    "stock": true,
+    "orderLink": "https://wa.me/"
+  },
+  {
+    "id": 2,
+    "name": "SLT Package",
+    "category": "SLT",
+    "price": "Add your price",
+    "description": "Add accurate package details, validity and conditions here.",
+    "image": "",
+    "stock": false,
+    "orderLink": "https://wa.me/"
+  }
+]

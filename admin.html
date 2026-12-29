@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product Admin | Lucifer Grace</title><link rel="stylesheet" href="products.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">LUCIFER GRACE</a><nav><a href="products.html">View Store</a></nav></header>
+<main class="wrap">
+<p class="eyebrow">STORE MANAGEMENT</p><h1>Product Admin</h1>
+<p class="intro">Edit products and stock status, then download the updated products.json file. Upload that file to GitHub to publish your changes.</p>
+<section class="product-card" style="min-height:0;margin-bottom:24px">
+  <label>Product name<br><input id="name" placeholder="e.g. Dialog Package"></label><br>
+  <label>Category / Network<br><input id="category" placeholder="e.g. Dialog"></label><br>
+  <label>Price<br><input id="price" placeholder="e.g. LKR 500"></label><br>
+  <label>Description<br><textarea id="description" rows="3" placeholder="Accurate package details and conditions"></textarea></label><br>
+  <label>Image path (optional)<br><input id="image" placeholder="images/dialog.jpg"></label><br>
+  <label>Order link<br><input id="orderLink" placeholder="https://wa.me/947XXXXXXXX"></label><br>
+  <label>Availability<br><select id="stock"><option value="true">In Stock</option><option value="false">Out of Stock</option></select></label><br>
+  <button id="save">Add product</button>
+</section>
+<div id="list" class="products-grid"></div>
+<p style="margin-top:25px"><button id="download">Download products.json</button></p>
+<p id="message" class="intro" aria-live="polite"></p>
+</main>
+<script src="admin.js"></script>
+</body></html>
