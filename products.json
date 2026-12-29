@@ -26,7 +26,7 @@
     "price": "LKR 4,500",
     "description": "Authorized Rockstar Games Account.",
     "image": "images/gta5.jpg",
-    "stock": "low": true,
+    "stock": "low",
     "orderLink": "https://www.instagram.com/lucifergrace17/"
   }
 ]
