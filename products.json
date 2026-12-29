@@ -3,20 +3,20 @@
     "id": 1,
     "name": "Dialog Package",
     "category": "Dialog",
-    "price": "Add your price",
-    "description": "Add accurate package details, validity and conditions here.",
+    "price": "LKR 650",
+    "description": "Support with Zoom Unlimited package",
     "image": "",
     "stock": true,
-    "orderLink": "https://wa.me/"
+    "orderLink": "https://www.instagram.com/lucifergrace17/"
   },
   {
     "id": 2,
     "name": "SLT Package",
     "category": "SLT",
-    "price": "Add your price",
-    "description": "Add accurate package details, validity and conditions here.",
+    "price": "950",
+    "description": "",
     "image": "",
     "stock": false,
-    "orderLink": "https://wa.me/"
+    "orderLink": "https://www.instagram.com/lucifergrace17/"
   }
 ]
