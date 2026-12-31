@@ -148,9 +148,40 @@
     <span>© <span id="year"></span> Lucifer Grace. All rights reserved.</span>
     <a href="#home">BACK TO TOP ↑</a>
   </footer>
+
+  <dialog id="welcomePopup" class="welcome-popup">
+
+    <button class="popup-close" id="closePopup" aria-label="Close advertisement">&times;</button>
+
+    <img
+      src="images/night-city-ad.webp"
+      alt="Night City Role Play Community Advertisement"
+      class="popup-poster"
+    >
+
+    <p class="advertisement-credit">
+      A Paid Advertisement By Night City Role Play Community x Lucifer Grace
+    </p>
+
+  </dialog>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const popup = document.getElementById("welcomePopup");
+      const closeButton = document.getElementById("closePopup");
+
+      popup.showModal();
+
+      closeButton.addEventListener("click", function () {
+        popup.close();
+      });
+    });
+  </script>
+
   <script src="script.js"></script>
 </body>
 </html>
+
 <dialog id="welcomePopup" class="welcome-popup">
 
   <button class="popup-close" id="closePopup">&times;</button>
